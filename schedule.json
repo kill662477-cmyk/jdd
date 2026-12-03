@@ -37,22 +37,22 @@
       "dayIndex": 3,
       "dayName": "수",
       "date": "2일",
-      "status": "방송 예정",
+      "status": "방송",
       "time": "오후 5:00",
       "title": "미니대전 🆚 씨나인",
-      "cellText": "2일 방송 예정 오후 5시",
-      "detailText": "방송 예정 오후 5:00 미니대전 🆚 씨나인",
+      "cellText": "2일 방송 오후 5시",
+      "detailText": "방송 오후 5:00 미니대전 🆚 씨나인",
       "clickMethod": "block-match"
     },
     {
       "dayIndex": 4,
       "dayName": "목",
       "date": "3일",
-      "status": "방송 예정",
+      "status": "방송",
       "time": "오후 5:00",
       "title": "미니대전 🆚 JSA",
-      "cellText": "3일 방송 예정 오후 5시",
-      "detailText": "방송 예정 오후 5:00 미니대전 🆚 JSA",
+      "cellText": "3일 방송 오후 5시 휴방 오후 11시",
+      "detailText": "방송 오후 5:00 미니대전 🆚 JSA",
       "clickMethod": "block-match"
     },
     {
@@ -79,5 +79,5 @@
     }
   ],
   "source": "https://www.sooplive.com/station/wjswlgns09/calendar",
-  "scrapedAt": "2026-12-02T15:48:18+09:00"
+  "scrapedAt": "2026-12-03T20:23:51+09:00"
 }
