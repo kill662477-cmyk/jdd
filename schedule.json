@@ -59,11 +59,11 @@
       "dayIndex": 5,
       "dayName": "금",
       "date": "4일",
-      "status": "방송 예정",
+      "status": "방송",
       "time": "오후 5:00",
       "title": "미니대전 🆚 JMT",
-      "cellText": "4일 방송 예정 오후 5시",
-      "detailText": "방송 예정 오후 5:00 미니대전 🆚 JMT",
+      "cellText": "4일 방송 오후 5시",
+      "detailText": "방송 오후 5:00 미니대전 🆚 JMT",
       "clickMethod": "block-match"
     },
     {
@@ -79,5 +79,5 @@
     }
   ],
   "source": "https://www.sooplive.com/station/wjswlgns09/calendar",
-  "scrapedAt": "2026-12-03T20:23:51+09:00"
+  "scrapedAt": "2026-12-04T17:44:17+09:00"
 }
